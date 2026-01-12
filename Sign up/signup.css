@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body {
+  height: 100vh;
+  background: linear-gradient(#000, #e23744);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  width: 360px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.container img {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e23744;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background: #c62836;
+}
+
+.strength {
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.weak {
+  color: red;
+}
+
+.medium {
+  color: orange;
+}
+
+.strong {
+  color: green;
+}
+
+.show-pass {
+  font-size: 14px;
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+#match-msg {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.weak { color: red; }
+.medium { color: orange; }
+.strong { color: green; }
